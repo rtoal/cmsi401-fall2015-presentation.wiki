@@ -1,8 +1,6 @@
 During the presentation we had a chat for people viewing remotely to comment or ask questions. Here is the transcript:
 
 ```
-[2:29pm][rtoal] Hi folks. The presentation will start next Monday at 1700 America/Los Angeles time.
-[2:50pm][rtoal] That's 2015-12-14T17:00-08:00 for you bots out there.
 [11:42am][rtoal] A little over 5 hours to go
 [2:55pm][Deezil] i'm ready!!
 [4:12pm][jacksonsouza] Standing by at work, excited to see the presentations!
