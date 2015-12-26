@@ -1,4 +1,4 @@
-During the presentation we had a chat for people viewing remotely to comment or ask questions. Here is the transcript:
+During the presentation we had a chat for people viewing remotely (as well as those in the audience!) to comment or ask questions. Here is the transcript:
 
 ```
 [11:42am][rtoal] A little over 5 hours to go
